@@ -1,4 +1,7 @@
-import { APIGatewayProxyEventV2, APIGatewayProxyResultV2 } from "aws-lambda";
+import type {
+  APIGatewayProxyEventV2,
+  APIGatewayProxyResultV2,
+} from "aws-lambda";
 import { v4 as uuidv4 } from "uuid";
 import { DynamoDBClient, ScanCommand } from "@aws-sdk/client-dynamodb";
 import {
